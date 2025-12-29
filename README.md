@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there my name's Oisín👋
 
 <!--
 **oimurray/oimurray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- I'm currently studying computer and electronic engineering in Trinity College Dublin.
+
+- This is where I try to keep a record of any and all of my projects that I start (and hopefully finish).
+
+- Hopefully you find anything here of interest, and any suggestions for any of the projects are greatly appreciated. You can reach me at oimurray@tcd.ie 
